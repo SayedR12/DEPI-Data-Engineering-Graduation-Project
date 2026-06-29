@@ -1,0 +1,13 @@
+[2026-06-29T00:00:12.524+0000] {processor.py:186} INFO - Started process (PID=2686) to work on /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:12.527+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/gold_pipeline.py for tasks to queue
+[2026-06-29T00:00:12.530+0000] {logging_mixin.py:190} INFO - [2026-06-29T00:00:12.530+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:12.551+0000] {processor.py:925} INFO - DAG(s) 'gold_price_pipeline' retrieved from /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:12.583+0000] {logging_mixin.py:190} INFO - [2026-06-29T00:00:12.583+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-06-29T00:00:12.612+0000] {logging_mixin.py:190} INFO - [2026-06-29T00:00:12.611+0000] {dag.py:4138} INFO - Setting next_dagrun for gold_price_pipeline to 2026-06-28 23:00:00+00:00, run_after=2026-06-29 00:00:00+00:00
+[2026-06-29T00:00:12.633+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/gold_pipeline.py took 0.115 seconds
+[2026-06-29T00:00:42.921+0000] {processor.py:186} INFO - Started process (PID=2859) to work on /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:42.923+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/gold_pipeline.py for tasks to queue
+[2026-06-29T00:00:42.926+0000] {logging_mixin.py:190} INFO - [2026-06-29T00:00:42.926+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:42.955+0000] {processor.py:925} INFO - DAG(s) 'gold_price_pipeline' retrieved from /opt/airflow/dags/gold_pipeline.py
+[2026-06-29T00:00:43.012+0000] {logging_mixin.py:190} INFO - [2026-06-29T00:00:43.012+0000] {dag.py:3211} INFO - Sync 1 DAGs
+[2026-06-29T00:00:43.065+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/gold_pipeline.py took 0.152 seconds
